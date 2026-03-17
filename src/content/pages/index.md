@@ -1,14 +1,14 @@
 ---
 _schema: default
 title: Astro Component Starter
-description: Build fast, customizable Astro sites with a modern component starter that is easy to edit and maintain.
+description: >-
+  Build fast, customizable Astro sites with a modern component starter that is
+  easy to edit and maintain.
 pageSections:
   - _component: page-sections/heroes/hero-center
     eyebrow:
-    heading: Yassine Started Something... 
-    subtext: >-
-      Built on web fundamentals. Easy to customize, fast to use, and simple to
-      maintain.
+    heading: Yassine Started Something...
+    subtext:
     buttonSections:
       - _component: building-blocks/core-elements/button
         text: Explore Components
@@ -94,9 +94,6 @@ pageSections:
     eyebrow: Principles
     heading: Built for real-world web projects
     subtext: No trends. No noise. Just reliability.
-    gap: xl
-    minItemWidth: 280
-    maxItemWidth: 360
     features:
       - title: Web fundamentals
         description: >-
@@ -130,6 +127,9 @@ pageSections:
         iconColor: pink
     colorScheme: inherit
     backgroundColor: surface
+    gap: xl
+    minItemWidth: 280
+    maxItemWidth: 360
     align: center
   - _component: page-sections/ctas/cta-center
     heading: Ready to start building?
@@ -159,8 +159,7 @@ pageSections:
     rounded: false
   - _component: page-sections/ctas/cta-center
     heading: We are testing!!!
-    subtext: >-
-      This is my section.
+    subtext: This is my section.
     buttonSections:
       - _component: building-blocks/core-elements/button
         text: Explore Components
@@ -181,4 +180,18 @@ pageSections:
     colorScheme: dark
     backgroundColor: surface
     rounded: false
+  - _component: page-sections/info-blocks/faq-section
+    heading: Frequently Asked Questions
+    items:
+      - title: What is going on here?
+        contentSections:
+          - _component: building-blocks/core-elements/text
+            text: |-
+              I have no idea.
+
+              ######
+            alignX: start
+    paddingVertical: 4xl
+    colorScheme: inherit
+    backgroundColor: accent
 ---
